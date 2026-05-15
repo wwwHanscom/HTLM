@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>
+                El título de la página.
+            <meta>
+                Información sobre la página, como la descripción, las palabras clave, etc.
+            <link>
+                Archivos CSS o JavaScript que se utilizan para diseñar la página.
+        <body>
+            El contenido de la página
+    </html>
